@@ -21,6 +21,12 @@
       "description": "Draws headings, tables, code blocks, callouts and list labels in Claude's replies with colour, weight and aligned columns in the terminal",
       "source": "./plugins/readable-replies",
       "category": "productivity"
+    },
+    {
+      "name": "prompt-rail",
+      "description": "Adds a strip above the prompt with a mark for each of the person's prompts: hover a mark to preview the prompt and reply, click it to jump back to it",
+      "source": "./plugins/prompt-rail",
+      "category": "productivity"
     }
   ]
 }
